@@ -1,15 +1,32 @@
 {
-  "edp": "0.1337",
-  "galp": "0.1443",
-  "golden": "0.1455",
-  "coop": "0.2487",
-  "plenitude": "0.1377",
-  "iber": "0.1486",
-  "repsol": "0.1424",
-  "endesa": "0.1399",
-  "ultima_atualizacao": "2026-12-19T12:54:44Z",
-  "ultima_verificacao": "2026-12-25T14:28:57Z",
-  "alterado": false,
-  "dias_sem_alteracao": 6,
-  "fonte": "ERSE"
+  "meta": {
+    "actualizado_em": "2026-12-26 07:00",
+    "metodo": "ENERSIA-AI v2.0",
+    "fontes_ok": 1,
+    "fontes_total": 3
+  },
+  "comercializadoras": {
+    "EDP": {
+      "preco_kwh": 0.142
+    },
+    "Repsol": {
+      "preco_kwh": 0.1425
+    },
+    "Endesa": {
+      "preco_kwh": 0.1425
+    },
+    "Goldenergy": {
+      "preco_kwh": 0.1599
+    },
+    "Plenitude": {
+      "preco_kwh": 0.1599
+    },
+    "Iberdrola": {
+      "preco_kwh": 0.1707
+    },
+    "Galp": {
+      "preco_kwh": 0.2123
+    }
+  },
+  "melhor_oferta": "EDP"
 }
